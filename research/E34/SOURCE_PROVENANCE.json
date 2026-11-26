@@ -1,0 +1,14 @@
+{
+  "stage": "E34",
+  "date": "2026-10-29",
+  "algorithm_name": "Contextual Rule Induction CART",
+  "current_neural_model_promoted": false,
+  "new_research_reference_baseline": true,
+  "no_global_checkpoint": "E34 uses per-world trees fitted at inference; no trainable global weights",
+  "status": "strong validated historical LawBench reference; not external blind oracle-free universal world model",
+  "original_archive_hashes": {
+    "TWM-Chat-N(2).7z": "c0d2af8afa4cd239414c3839ece4cdaa210021c05dc29d309abcf16d50065c8f",
+    "TWM_E33_COMPLETE_REPRODUCIBLE.zip": "3b5f28ef44360ff4a21e5146a706e76ca5301fee2eab0eea71935d4782a90173",
+    "TWM_E22_COMPLETE_REPRODUCIBLE.zip": "685ca01a2490812dfd67bab5dde579629bacb129a53d2740383cc683bcf482f9"
+  }
+}

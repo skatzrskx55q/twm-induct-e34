@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "independent_truth_masks_reconstructed": 9600,
+  "models": 9,
+  "details": {
+    "17__known_val": {
+      "predictions": 1280,
+      "full": 998,
+      "all_match": true
+    },
+    "29__known_val": {
+      "predictions": 1280,
+      "full": 1028,
+      "all_match": true
+    },
+    "43__known_val": {
+      "predictions": 1280,
+      "full": 1007,
+      "all_match": true
+    },
+    "17__paired_known": {
+      "predictions": 160,
+      "full": 127,
+      "all_match": true
+    },
+    "29__paired_known": {
+      "predictions": 160,
+      "full": 130,
+      "all_match": true
+    },
+    "43__paired_known": {
+      "predictions": 160,
+      "full": 125,
+      "all_match": true
+    },
+    "17__N39_open": {
+      "predictions": 160,
+      "full": 97,
+      "all_match": true
+    },
+    "29__N39_open": {
+      "predictions": 160,
+      "full": 99,
+      "all_match": true
+    },
+    "43__N39_open": {
+      "predictions": 160,
+      "full": 99,
+      "all_match": true
+    }
+  },
+  "N2_rollout_primary_evaluator_uses_existing_reference_targets_only": true
+}

@@ -1,0 +1,23 @@
+{
+  "17": {
+    "exact_pairs": 27,
+    "exact_pairs_after_history_swaps": 0,
+    "distinct_prediction_pairs": 80,
+    "permutation_equivariance_exact": 160,
+    "permutation_total": 160
+  },
+  "29": {
+    "exact_pairs": 27,
+    "exact_pairs_after_history_swaps": 0,
+    "distinct_prediction_pairs": 80,
+    "permutation_equivariance_exact": 160,
+    "permutation_total": 160
+  },
+  "43": {
+    "exact_pairs": 28,
+    "exact_pairs_after_history_swaps": 0,
+    "distinct_prediction_pairs": 80,
+    "permutation_equivariance_exact": 160,
+    "permutation_total": 160
+  }
+}

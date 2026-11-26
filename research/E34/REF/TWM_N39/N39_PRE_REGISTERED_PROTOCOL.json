@@ -1,0 +1,120 @@
+{
+  "data": {
+    "candidate_per_law": 50000,
+    "held_pairs": 80,
+    "history_steps": 8,
+    "initial_probability_grid": [
+      0.1,
+      0.25,
+      0.4,
+      0.6,
+      0.8,
+      0.95
+    ],
+    "n_nodes": 4,
+    "random_seed": 393939,
+    "split": "Test matched L3-vs-known8 terminal state and action, independent contiguous observed 8-step histories; both edge and node futures differ; no same terminal or full history in previous N27-N38 held sets; no L3 transitions in any train set. Candidate selection SHA-ranked, no model-informed choice.",
+    "train_law_distribution": {
+      "diverse_known": {
+        "0": 15,
+        "1": 15,
+        "10": 15,
+        "11": 15,
+        "12": 15,
+        "13": 15,
+        "14": 15,
+        "15": 15,
+        "2": 15,
+        "3": 15,
+        "4": 15,
+        "5": 15,
+        "6": 15,
+        "7": 15,
+        "8": 15,
+        "9": 15
+      },
+      "two_known": {
+        "5": 120,
+        "8": 120
+      }
+    },
+    "train_rows_per_arm": 240
+  },
+  "date": "2026-10-22",
+  "evaluation": {
+    "blinding": "Training closes all 6 checkpoints before first held result evaluated; no changes to decision threshold 0, tests, loss weights, or checkpoint selection after first assessment",
+    "interpretation": "PASS if gate; otherwise FAIL and never present as L3 acquisition. Novel law atoms exposed in bank do not by themselves imply compositional generalization.",
+    "primary": "number fully exact L3 one-step rows among 80 unseen-law histories; also both-side exact L3+known8 causal pair among 80",
+    "secondary": [
+      "separate known8 exact",
+      "edge/node exact and changed vs neutral",
+      "no_history post-hoc diagnostic by zeroing history",
+      "N29 frozen control nonmatched",
+      "history-swapped diagnostic if possible"
+    ],
+    "success_gate": {
+      "min_l3_exact": 20,
+      "min_l3_gain_vs_two_known": 8,
+      "min_paired_exact": 8,
+      "min_passing_seeds": 2
+    }
+  },
+  "goal": "First unseen-composition L3 causal-law acquisition test after known-law N27-N38",
+  "immutables": "No modification to original baseline, original manifesto; only append to HISTORY_ACTIVE_RU.md.",
+  "known_law_reference": "Offline label authoring and independent QA ONLY, not neural inference",
+  "novel_definition": "The full ordered edge/node operator pair not included in any supervised training formulas; partial atoms/operators can occur in known bank",
+  "novel_formula_neural_runtime": false,
+  "novel_formula_training_labels": 0,
+  "novel_law": {
+    "edge": {
+      "op": "xor",
+      "p": "dst_actor",
+      "q": "twohop"
+    },
+    "node": {
+      "op": "xor",
+      "p": "incoming_on",
+      "q": "outgoing_on"
+    }
+  },
+  "prior_baseline": {
+    "N38_zip_sha256": "eadc3e2f01d89be21c9d71f6479d2197d7a23d23a2c519dd5d5e83dfb89f66e4",
+    "R12_R13_original_zip_sha256": "17b9075846fb3ca4a26574d69c770e2c8012ba11f416473b6d8d04850a4c7de8",
+    "history_prefix_sha256": "caa8ce3b14b72c13b8df76f1a1dbc88daf413e058693c37301430f12ed2d5888",
+    "manifest_sha256": "2fd4885e8db38b44adac4a625921a18c3a6b09b3a18fdf36e249fd031cb72c51"
+  },
+  "source_sha256": {
+    "CODE/lawbench_v0.py": "f57eb07369d321fac1913383c17593cd7c075239c69e4525adb4be821ebc43d5",
+    "CODE/lawbench_v0_independent_qa.py": "67f3f5a68a9ae34e0bcb4a7112977220a11e6877767acf2b01433ee99f330501",
+    "CODE/n17_model.py": "1d6011e864b61e10d6532620424df38beb91feb74f523ad078f1b97d8aaabd7e",
+    "CODE/n29.py": "414e930d7e7c951f0d1e6ec100a8e46e6ece00a2c16ad2e15fa623436a15434d",
+    "CODE/n3_pilot.py": "aa43e70fe9e568ad90fd70ca8de0b68ee21f0d21f149e8194860cefdebbdc9fc",
+    "CODE/n7_binding.py": "744ec371124a12043b685c7ff9cff65b3d10e6350f18369b05e5a7a66e184de4",
+    "CODE/vectorized_law.py": "9705ac9741bcbfb7273a18369f0adcc57a2792f0d4110f8dfa83ae4964596720",
+    "DATA/KNOWN_LAWS_REFERENCE_ONLY.json": "c98ddada018ba5121578eeb588936b27cc0ca378a0c9fbde5fc4a629aef0b0b1"
+  },
+  "stage": "N39",
+  "status": "PRE_REGISTERED_BEFORE_DATA_AND_OPTIMIZER",
+  "training": {
+    "architecture": "N7ObjectDynamics, 18,738 trainable parameters",
+    "arms": [
+      "two_known",
+      "diverse_known"
+    ],
+    "batch_size": 32,
+    "checkpoint_steps": [
+      240,
+      480
+    ],
+    "fixed_frozen_context": "N29 full_history checkpoints retained as nonmatched contextual controls, NOT part of matched comparison",
+    "loss": "masked binary cross entropy edge + node, both arms same minibatch index schedule, same initial weights for same seed, fresh AdamW",
+    "lr": 0.001,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "updates": 480,
+    "weight_decay": 0.0001
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "research/E34/CODE/e34_counterfactual_audit.py": {
+    "sha256": "1e97de40cba08c8236d60c4a2fd37cfb34b3b9498a103214546f51df7aa96db6",
+    "size": 3025
+  },
+  "research/E34/CODE/e34_evaluate.py": {
+    "sha256": "9dde26071691b1046a44009da835f372b46c2e63fcd3a568b5672942c32828b4",
+    "size": 3767
+  },
+  "research/E34/CODE/e34_independent_audit.py": {
+    "sha256": "609b7c01232a641d7ec7fb14ec9ab0d51dab7c7e3402c0d44b73194725fa7aca",
+    "size": 2339
+  },
+  "research/E34/CODE/e34_induction.py": {
+    "sha256": "744ed2b74aa27066cc64ee252f9788dd3d2e757290cefb4a01e07a942d81f742",
+    "size": 3081
+  },
+  "research/E34/CODE/e34_n2_rollout.py": {
+    "sha256": "862e5a7d521dbc202d8477659328c4d5713d73eb621fb2797aa7d783b3463dd7",
+    "size": 4921
+  },
+  "research/E34/CODE/e34_robustness_extra.py": {
+    "sha256": "037ddefb004c1522b34efb3a9b1a1594b4fa40e748f44f7e39e5e73a676c5331",
+    "size": 1006
+  },
+  "research/E34/CODE/e34_statistical_audit.py": {
+    "sha256": "5e4a1383bbb7b07a747196e4287d4ee6cfce956bdb6aebf665065679df4ff904",
+    "size": 3365
+  },
+  "research/E34/CODE/e34_tree_prototype.py": {
+    "sha256": "afec05e42e4d08b3394d705c5c2c81d4878811f80b3ebb1c80409566a3a0de45",
+    "size": 3230
+  },
+  "research/E34/CODE/n17_model.py": {
+    "sha256": "1d6011e864b61e10d6532620424df38beb91feb74f523ad078f1b97d8aaabd7e",
+    "size": 2009
+  },
+  "research/E34/CODE/n3_pilot.py": {
+    "sha256": "aa43e70fe9e568ad90fd70ca8de0b68ee21f0d21f149e8194860cefdebbdc9fc",
+    "size": 10095
+  },
+  "research/E34/E34_FROZEN_PROTOCOL.json": {
+    "sha256": "cc5f92f47930811769e91eb234e88f5376bd0c6544d0557487acf3eb15b427d1",
+    "size": 1448
+  },
+  "research/E34/E34_MANIFEST_SHA256.json": {
+    "sha256": "fc996628869fa074b8111592434a111f196a03cdcc447d3438b000940aae8b36",
+    "size": 10444
+  },
+  "research/E34/INPUTS/known_val_records.json": {
+    "sha256": "feeebabc4c74252d9b551c886dd487ca38e5bff25544a5d6ea0f276a944e0d57",
+    "size": 9391859
+  },
+  "research/E34/INPUTS/known_val_tensors.pt": {
+    "sha256": "3cfebf8ed4644d3325a1ebfadb5a804f19628aec48083bdd3ff1bcceddbfa0e5",
+    "size": 19572709
+  },
+  "research/E34/INPUTS/paired_known_records.json": {
+    "sha256": "b316d63e7c6c890319d847de3969933db06968092135ac9e7243c1fe1fd7630f",
+    "size": 339451
+  },
+  "research/E34/INPUTS/paired_known_tensors.pt": {
+    "sha256": "c80032c8fe2b99bda1299e7eeadf2085a905d6306e57eb9d738548d74d2a3624",
+    "size": 2214412
+  },
+  "research/E34/INPUTS/train_records.json": {
+    "sha256": "953b2321b3054dfdbb74a1218c768592b8abf59bd537dae380364a89ff9d326d",
+    "size": 15018771
+  },
+  "research/E34/INPUTS/train_tensors.pt": {
+    "sha256": "1a2e475b649948194865d3017e9f66e68e8d5c3eac6bc58b120b53121e404afd",
+    "size": 31313829
+  },
+  "research/E34/README_RU.md": {
+    "sha256": "8ba22a8e5efff16ccf0705d6599d47b53ac6257863821f325b5f7d45cd3195a4",
+    "size": 7086
+  },
+  "research/E34/REF/E22_METRICS.json": {
+    "sha256": "3ca01e2397102abf55d98b1959e369f4759cc0f13b2e1c128bc1f0021410079c",
+    "size": 85895
+  },
+  "research/E34/REF/E22_RAW_LOGITS.npz": {
+    "sha256": "17338e4248c9662f743f8610b91ff1c57c6acbd6c39dd6e525aeca7ecc5d7e61",
+    "size": 1255537
+  },
+  "research/E34/REF/E22_focal_seed17.pt": {
+    "sha256": "e8addfcd3755d13cf0ca4cb0979263522c9b3eee833d384f1d63b361f0568481",
+    "size": 249441
+  },
+  "research/E34/REF/E22_focal_seed29.pt": {
+    "sha256": "934e4d18c3211454e30fb43c26e29b717e59bfd1c955f135b1c7c87ea2ef0503",
+    "size": 249441
+  },
+  "research/E34/REF/E22_focal_seed43.pt": {
+    "sha256": "f3d1eededc1904c5060cface63ab4f612a247b6f57c441b2a0b1042b2d0fbb53",
+    "size": 249441
+  },
+  "research/E34/REF/E22_n17_model.py": {
+    "sha256": "1d6011e864b61e10d6532620424df38beb91feb74f523ad078f1b97d8aaabd7e",
+    "size": 2009
+  },
+  "research/E34/REF/N3_history_matched_seed17.json": {
+    "sha256": "dc67f11d26fdc40e07b45c5b786262a67549845537a34690447cb5c0120e26a9",
+    "size": 24567
+  },
+  "research/E34/REF/N3_history_matched_seed29.json": {
+    "sha256": "c3b0262dc50d70271691adac705233a6d59ee7d76a725ebd819ecde6c1119152",
+    "size": 24573
+  },
+  "research/E34/REF/N3_history_matched_seed43.json": {
+    "sha256": "47970c5328212dbc9d5570332c8c069a1c440f3eb941abdf5a1bd95e38f7ac35",
+    "size": 24545
+  },
+  "research/E34/REF/SOURCE_N2_ORIGINAL_2026_10_21.zip": {
+    "sha256": "91811f0739af1dabc04dae886c6724ab8df5a810ac392b22f2917110cc45209a",
+    "size": 1565340
+  },
+  "research/E34/REF/SOURCE_N39_ORIGINAL_2026_10_22.zip": {
+    "sha256": "16f966535c316af5f02f7bbdaf8900213d70b31925308a678b20fc054929dce6",
+    "size": 4448429
+  },
+  "research/E34/REF/SOURCE_N3_HISTORICAL_2026_10_21.zip": {
+    "sha256": "8245669a82bc270c430d2c7d3919578434a4c253320fc1ca4e912092d5a1f5b3",
+    "size": 481540
+  },
+  "research/E34/REF/TWM_N2/N2_DATA/N2_MODEL_INPUTS.jsonl": {
+    "sha256": "c158b26be176bf06b6fb635948fd15ceaa99b5360916689b5f098ba0d7bbfd92",
+    "size": 15191122
+  },
+  "research/E34/REF/TWM_N2/N2_DATA/N2_PRIVATE_EPISODE_META.jsonl": {
+    "sha256": "fc00f69d2a32fba1d702a18825c4dd4ccee0d4d35a9397d443a752430e843195",
+    "size": 773341
+  },
+  "research/E34/REF/TWM_N2/N2_DATA/N2_PRIVATE_LABELS.jsonl": {
+    "sha256": "625986530c00f0ee913c97c700ec4656e8135398a50995e451320b5d606f06b9",
+    "size": 5583296
+  },
+  "research/E34/REF/TWM_N2/N2_PROTOCOL_PRE_REGISTERED.json": {
+    "sha256": "e9760f8efbdaef36044317fd07e472f18bbf3987e8e7e753a2604520e25c6277",
+    "size": 7198
+  },
+  "research/E34/REF/TWM_N39/CODE/lawbench_v0.py": {
+    "sha256": "f57eb07369d321fac1913383c17593cd7c075239c69e4525adb4be821ebc43d5",
+    "size": 3414
+  },
+  "research/E34/REF/TWM_N39/CODE/lawbench_v0_independent_qa.py": {
+    "sha256": "67f3f5a68a9ae34e0bcb4a7112977220a11e6877767acf2b01433ee99f330501",
+    "size": 2080
+  },
+  "research/E34/REF/TWM_N39/CODE/n17_model.py": {
+    "sha256": "1d6011e864b61e10d6532620424df38beb91feb74f523ad078f1b97d8aaabd7e",
+    "size": 2009
+  },
+  "research/E34/REF/TWM_N39/CODE/n29.py": {
+    "sha256": "414e930d7e7c951f0d1e6ec100a8e46e6ece00a2c16ad2e15fa623436a15434d",
+    "size": 20624
+  },
+  "research/E34/REF/TWM_N39/CODE/n39.py": {
+    "sha256": "8231f826aaa7c72dbe36038e1d48d24ecccd7505ad81ef2f5186ac3081406717",
+    "size": 16299
+  },
+  "research/E34/REF/TWM_N39/CODE/n39_posthoc_diagnostics.py": {
+    "sha256": "629ac593511d998d3bbef6e221e6aff648810afdea32d4783b5aa72efe8172ae",
+    "size": 2026
+  },
+  "research/E34/REF/TWM_N39/CODE/n3_pilot.py": {
+    "sha256": "aa43e70fe9e568ad90fd70ca8de0b68ee21f0d21f149e8194860cefdebbdc9fc",
+    "size": 10095
+  },
+  "research/E34/REF/TWM_N39/CODE/n7_binding.py": {
+    "sha256": "744ec371124a12043b685c7ff9cff65b3d10e6350f18369b05e5a7a66e184de4",
+    "size": 13394
+  },
+  "research/E34/REF/TWM_N39/CODE/vectorized_law.py": {
+    "sha256": "9705ac9741bcbfb7273a18369f0adcc57a2792f0d4110f8dfa83ae4964596720",
+    "size": 2760
+  },
+  "research/E34/REF/TWM_N39/DATA/KNOWN_LAWS_REFERENCE_ONLY.json": {
+    "sha256": "c98ddada018ba5121578eeb588936b27cc0ca378a0c9fbde5fc4a629aef0b0b1",
+    "size": 5690
+  },
+  "research/E34/REF/TWM_N39/DATA/N39_DIVERSE_KNOWN_TRAIN_RECORDS.json": {
+    "sha256": "8b3c4a23a40a23697d9190f64f90286e7b84eb8e25491443c5a310b08e1e2abc",
+    "size": 1761949
+  },
+  "research/E34/REF/TWM_N39/DATA/N39_DIVERSE_KNOWN_TRAIN_TENSORS.pt": {
+    "sha256": "189afbbebcc14f92a89430cd3ec225af538a33dd607aaaa3deef73aee83b7a86",
+    "size": 3322053
+  },
+  "research/E34/REF/TWM_N39/DATA/N39_HELD_RECORDS.json": {
+    "sha256": "d2b87e7a8609ffbb6c1a62cb6d42dc4cd8e3dfdeba273a57e711305d5e9712cf",
+    "size": 1174259
+  },
+  "research/E34/REF/TWM_N39/DATA/N39_HELD_TENSORS.pt": {
+    "sha256": "cd6643e949c1810258d3db498c668f391beb991f4c5be2a5884ed8cf90533567",
+    "size": 2215829
+  },
+  "research/E34/REF/TWM_N39/DATA/N39_TWO_KNOWN_TRAIN_RECORDS.json": {
+    "sha256": "6393fb792b4a080ecca8909138b3b472904781af51a123d5c2e5084f84f02673",
+    "size": 1760899
+  },
+  "research/E34/REF/TWM_N39/DATA/N39_TWO_KNOWN_TRAIN_TENSORS.pt": {
+    "sha256": "4f8b76b41dcc0797213c135ba2bf4b59399d39e8474caa998ceecd6036f08b67",
+    "size": 3321989
+  },
+  "research/E34/REF/TWM_N39/HISTORY_ACTIVE_RU.md": {
+    "sha256": "a9b22bb02acd74926139e4f04bc25d1840879e0b53a87f036276cc13eb719c14",
+    "size": 1534829
+  },
+  "research/E34/REF/TWM_N39/HISTORY_ACTIVE_RU_PRE_N39.md": {
+    "sha256": "caa8ce3b14b72c13b8df76f1a1dbc88daf413e058693c37301430f12ed2d5888",
+    "size": 1521365
+  },
+  "research/E34/REF/TWM_N39/N39_PRE_REGISTERED_PROTOCOL.json": {
+    "sha256": "8295a09751c1364ef64ba8c1b48b61d5b28e2db86c5b12723c22bdb8b989daa0",
+    "size": 4616
+  },
+  "research/E34/REF/TWM_N39/PAYLOAD_SHA256.json": {
+    "sha256": "56fdb1a524ca670c817c9d3e00bc24ff5d3c6b7b2536e484b79ea6238ae3df25",
+    "size": 6046
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_CODE_PROVENANCE.json": {
+    "sha256": "48aca5130eb0b4e4bbdcb01b84b22659bb7a1bb356d9c963e7649fc891f7d9da",
+    "size": 470
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_DATA_QA.json": {
+    "sha256": "68c1dc3295c9d07d0d5f218538a81a64b24e7768a57a6b90dd3171f1c2a034f2",
+    "size": 1431
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_EVALUATION.json": {
+    "sha256": "bc78fa2d8418b30fd3a318e7f45f619d286480677da0ac61426bd74c2dd55683",
+    "size": 5173
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_INDEPENDENT_AUDIT.json": {
+    "sha256": "7809c7442b9fe36ff8ab1bde3f057b5956d016fdd6f8a5251a41007fd55b9566",
+    "size": 296
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_POST_OPEN_DIAGNOSTICS.json": {
+    "sha256": "46d93ded0af8db6c45b36f93d2f868492721753f27095efb470dcd561fee60b6",
+    "size": 6701
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_RAW_diverse_known_17.json": {
+    "sha256": "0991972eabc296eec12909fdb8af76f2b5a5a673faf25c9fa024dd1906701874",
+    "size": 96815
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_RAW_diverse_known_29.json": {
+    "sha256": "ae382fd5487f35a22d6b637616ce631b57ce761016aed2f8496d1715283b3b6b",
+    "size": 96815
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_RAW_diverse_known_43.json": {
+    "sha256": "af82b97616d25470bce296afa7b71834f765c4bf47ff1b4932c35e5fc6dcb902",
+    "size": 96815
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_RAW_two_known_17.json": {
+    "sha256": "7ef372574cdebe09dcb4fc8dff9bc4d861e78f6529c2599d2414af5a325f91a1",
+    "size": 96818
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_RAW_two_known_29.json": {
+    "sha256": "352907382faa41f4f8ad890a299c631de1341fdea46d47204c9df17345dbe7e9",
+    "size": 96817
+  },
+  "research/E34/REF/TWM_N39/RESULTS/N39_RAW_two_known_43.json": {
+    "sha256": "1bdf808764378b8a56dd19597380aceb86599aed7565feb2e970780f0a70045a",
+    "size": 96818
+  },
+  "research/E34/REF/TWM_N39/TWM_MANIFEST_RU.md": {
+    "sha256": "2fd4885e8db38b44adac4a625921a18c3a6b09b3a18fdf36e249fd031cb72c51",
+    "size": 26267
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N29_full_history_seed17_step480.pt": {
+    "sha256": "cd18f52d1168ee508e001fd012efc5b4769b8cc5ffa94c490ba85be133259ea7",
+    "size": 256088
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N29_full_history_seed29_step480.pt": {
+    "sha256": "07f98ae40ff00fff5bf76d7f4eea1005c37228b07ff35adfbc7b8418169f25d4",
+    "size": 256088
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N29_full_history_seed43_step480.pt": {
+    "sha256": "784668a7b43cf4fbf71886ce8063178b5c8bc209d97260a5a46cf788e08c7ca7",
+    "size": 256088
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_diverse_known_seed17_step240.pt": {
+    "sha256": "57a2d384420b2dde53058d35f1712ca99cd8dc98f0a764109f3daea6e6e311dd",
+    "size": 250841
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_diverse_known_seed17_step480.pt": {
+    "sha256": "9fbf69f0e61bbe636f3a435fc06155d090196797a133a73cdef3d118d090d807",
+    "size": 250841
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_diverse_known_seed29_step240.pt": {
+    "sha256": "df2eea3fa9a9e5bfc1d1acfefb8daad97fc217577a3a978a9a6e1f4d2fd1c9ef",
+    "size": 250841
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_diverse_known_seed29_step480.pt": {
+    "sha256": "c4adef3500620340c32c858242ca8e860e85bdcf402aff111413cf7f4d2ce9ea",
+    "size": 250841
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_diverse_known_seed43_step240.pt": {
+    "sha256": "bf5bc2a38d79dedad22fb8ecccf0472719e8ec1f140579d38f5a44a2e7433d9d",
+    "size": 250841
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_diverse_known_seed43_step480.pt": {
+    "sha256": "165c74740da427b8245d7c4cf805a3f1505220890157b4be8baaf435cfc68b81",
+    "size": 250841
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_two_known_seed17_step240.pt": {
+    "sha256": "6ffd3d9a9c42116d631450cfdc41386fd7dd5241fdd43fe53fa703c8337e716e",
+    "size": 250497
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_two_known_seed17_step480.pt": {
+    "sha256": "e8acd2f5cb332eef336210de59dac4dd671eef90441781b4caeba3153a377e5f",
+    "size": 250497
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_two_known_seed29_step240.pt": {
+    "sha256": "1047a35497a232c6faad3cd7f0bb38c54ee7b754b43775caf6a8520b932099ba",
+    "size": 250497
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_two_known_seed29_step480.pt": {
+    "sha256": "681fb5f2ab13ee3ec65d0e10b182bb280769e84b0bb58840060d68ae3cc3b09b",
+    "size": 250497
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_two_known_seed43_step240.pt": {
+    "sha256": "4f4423202cea9cedbc22a6bcd20cd5fe72f4d4fe60be35c7d3b9a65422c1d1c0",
+    "size": 250497
+  },
+  "research/E34/REF/TWM_N39/WEIGHTS/N39_two_known_seed43_step480.pt": {
+    "sha256": "c8f9f2c078b3a0f6119398f21af7db4ac3d9c2b290acb90bb062b593da96534d",
+    "size": 250497
+  },
+  "research/E34/RESULTS/E34_COUNTERFACTUAL_AUDIT.json": {
+    "sha256": "9cc1b1068d51f7a9ce36294291ffb9729dd41ae9574e91046b38d4d505b46ea1",
+    "size": 569
+  },
+  "research/E34/RESULTS/E34_EXTRA_SEEDS.json": {
+    "sha256": "e75a44a16d87a590beb06dab5a5592ec230032781d3bc85fb76f314cdb83d78a",
+    "size": 2297
+  },
+  "research/E34/RESULTS/E34_INDEPENDENT_AUDIT.json": {
+    "sha256": "f3fc03feed75bec30ed26008be8feaee98ce728708c077a5e89e11e2e9d98396",
+    "size": 1081
+  },
+  "research/E34/RESULTS/E34_METRICS.json": {
+    "sha256": "7aa4acdbe69c3bdd2537d449c8b7710b711fde5ef44f3333724c078dbb25704f",
+    "size": 12497
+  },
+  "research/E34/RESULTS/E34_N2_ROLLOUT.json": {
+    "sha256": "32a52b8653db01026e9cf502eb713cb2290b64e28262cd4e093aa518b82070fd",
+    "size": 14564
+  },
+  "research/E34/RESULTS/E34_RAW_PREDICTIONS.npz": {
+    "sha256": "f2ad1b49450f1331d3cdc58f584681506bfa68f7dffe237ab8f0764211687487",
+    "size": 37449
+  },
+  "research/E34/RESULTS/E34_STATISTICAL_AUDIT.json": {
+    "sha256": "90bd0cc734eadefa143bda015ee2422973df1acc3cfad8196f28e710c49bc9a4",
+    "size": 1785
+  },
+  "research/E34/RESULTS/ENVIRONMENT.json": {
+    "sha256": "db7af6614bf7bbe2dd2be7caf0e5f527d81dbed40ed40afff1b5f00082d04269",
+    "size": 145
+  },
+  "research/E34/RESULTS/n2_rollout.log": {
+    "sha256": "2de18eef4676b2972695cb8c7c3e1d8eb9f2f65e14c1e7533cb611e7acf75270",
+    "size": 1887
+  },
+  "research/E34/RESULTS/n2_rollout.pid": {
+    "sha256": "20a0129baf387b7f3cc7aca727026ecdc1c9b35cfea2b1bee9fa9f77c0a1eff5",
+    "size": 5
+  },
+  "research/E34/SOURCE_PROVENANCE.json": {
+    "sha256": "072b090e15396646d944d49038442b9cd3dfb271050071e573f8ff71daea3620",
+    "size": 747
+  },
+  "research/E34/TWM_E34_FULL_STAGE_REPORT_RU.docx": {
+    "sha256": "6225a41bd2168a209ca6fb34fe6a3765cc52d07f0d87f6ef768f85fba45ef0e2",
+    "size": 45469
+  },
+  "research/E34/build_report.py": {
+    "sha256": "db00ac025974aee17aca814ba199a1438228f24d8acf3fcd3d6704014e850bfb",
+    "size": 21207
+  },
+  "research/E34/verify_manifest.py": {
+    "sha256": "7e23181d04a61e506d59e1e9f104fe6b233785fea3084cc86a438817b2c03724",
+    "size": 452
+  }
+}

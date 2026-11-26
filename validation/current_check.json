@@ -1,0 +1,9 @@
+{
+  "name": "e34",
+  "exit_code": 0,
+  "seconds": 2.02,
+  "command": [
+    "python",
+    "verify_manifest.py"
+  ]
+}

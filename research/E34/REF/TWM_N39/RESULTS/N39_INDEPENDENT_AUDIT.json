@@ -1,0 +1,9 @@
+{
+  "immutable_unchanged": true,
+  "independent_transition_checks": 5760,
+  "main_verdict": "FAIL",
+  "neural_predictions_recomputed": 1920,
+  "optimizer_checkpoints_strict_loaded": 12,
+  "protocol_sha256": "8295a09751c1364ef64ba8c1b48b61d5b28e2db86c5b12723c22bdb8b989daa0",
+  "status": "PASS"
+}

@@ -1,0 +1,108 @@
+{
+  "status": "POSTHOC_ADDITIONAL_SEEDS_NOT_PRIMARY_GATE",
+  "seeds": {
+    "53": {
+      "known_val": {
+        "n": 1280,
+        "full": 1024,
+        "pairs": null,
+        "per_law": {
+          "KNOWN_0": 60,
+          "KNOWN_1": 68,
+          "KNOWN_2": 77,
+          "KNOWN_3": 44,
+          "KNOWN_4": 76,
+          "KNOWN_5": 76,
+          "KNOWN_6": 70,
+          "KNOWN_7": 72,
+          "KNOWN_8": 61,
+          "KNOWN_9": 73,
+          "KNOWN_10": 66,
+          "KNOWN_11": 23,
+          "KNOWN_12": 77,
+          "KNOWN_13": 53,
+          "KNOWN_14": 67,
+          "KNOWN_15": 61
+        }
+      },
+      "N39_open": {
+        "n": 160,
+        "full": 94,
+        "pairs": 25,
+        "per_law": {
+          "L3_UNSEEN": 27,
+          "KNOWN_8": 67
+        }
+      }
+    },
+    "71": {
+      "known_val": {
+        "n": 1280,
+        "full": 1020,
+        "pairs": null,
+        "per_law": {
+          "KNOWN_0": 60,
+          "KNOWN_1": 71,
+          "KNOWN_2": 76,
+          "KNOWN_3": 44,
+          "KNOWN_4": 75,
+          "KNOWN_5": 75,
+          "KNOWN_6": 70,
+          "KNOWN_7": 69,
+          "KNOWN_8": 62,
+          "KNOWN_9": 73,
+          "KNOWN_10": 65,
+          "KNOWN_11": 26,
+          "KNOWN_12": 79,
+          "KNOWN_13": 53,
+          "KNOWN_14": 64,
+          "KNOWN_15": 58
+        }
+      },
+      "N39_open": {
+        "n": 160,
+        "full": 95,
+        "pairs": 24,
+        "per_law": {
+          "L3_UNSEEN": 26,
+          "KNOWN_8": 69
+        }
+      }
+    },
+    "89": {
+      "known_val": {
+        "n": 1280,
+        "full": 1006,
+        "pairs": null,
+        "per_law": {
+          "KNOWN_0": 56,
+          "KNOWN_1": 62,
+          "KNOWN_2": 77,
+          "KNOWN_3": 43,
+          "KNOWN_4": 76,
+          "KNOWN_5": 75,
+          "KNOWN_6": 70,
+          "KNOWN_7": 72,
+          "KNOWN_8": 60,
+          "KNOWN_9": 72,
+          "KNOWN_10": 61,
+          "KNOWN_11": 31,
+          "KNOWN_12": 77,
+          "KNOWN_13": 53,
+          "KNOWN_14": 60,
+          "KNOWN_15": 61
+        }
+      },
+      "N39_open": {
+        "n": 160,
+        "full": 94,
+        "pairs": 24,
+        "per_law": {
+          "L3_UNSEEN": 26,
+          "KNOWN_8": 68
+        }
+      }
+    }
+  },
+  "method": "same frozen E34, random tree feature-tie order only"
+}

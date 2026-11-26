@@ -1,0 +1,3 @@
+Working directory: /tmp/twm-research-sfeiw1vq/research/E34
+Command: ['/opt/pyvenv/bin/python', 'verify_manifest.py']
+PASS 95 files verified; no data missing

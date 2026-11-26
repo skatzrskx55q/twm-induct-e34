@@ -1,0 +1,6 @@
+{
+  "source": "Implementation script created before data and training, its hash recorded post-run (not part of pre-registration source locks). No changes to main implementation after authoring.",
+  "n39_py_sha256": "8231f826aaa7c72dbe36038e1d48d24ecccd7505ad81ef2f5186ac3081406717",
+  "pre_registered_sha256": "8295a09751c1364ef64ba8c1b48b61d5b28e2db86c5b12723c22bdb8b989daa0",
+  "posthoc_py_sha256": "629ac593511d998d3bbef6e221e6aff648810afdea32d4783b5aa72efe8172ae"
+}

@@ -1,0 +1,3 @@
+cwd: E34
+command: python verify_manifest.py
+PASS 95 files verified; no data missing

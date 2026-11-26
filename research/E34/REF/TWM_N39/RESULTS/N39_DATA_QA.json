@@ -1,0 +1,39 @@
+{
+  "eligible_both_edge_and_node_differ": 2541,
+  "held_train_terminal_overlap": 0,
+  "independently_checked_transitions": 5760,
+  "known_prior_excluded_unique_states": 1252,
+  "known_prior_rows_examined": {
+    "27": 192,
+    "28": 400,
+    "29": 400,
+    "30": 400,
+    "31": 400,
+    "32": 160,
+    "33": 816,
+    "34": 1104,
+    "35": 528,
+    "36": 160,
+    "37": 1264,
+    "38": 1424
+  },
+  "n_test_pairs": 80,
+  "n_train_rows": {
+    "diverse_known": 240,
+    "two_known": 240
+  },
+  "prior_terminal_overlap": 0,
+  "protocol_sha256": "8295a09751c1364ef64ba8c1b48b61d5b28e2db86c5b12723c22bdb8b989daa0",
+  "sha256": {
+    "DATA/N39_DIVERSE_KNOWN_TRAIN_RECORDS.json": "8b3c4a23a40a23697d9190f64f90286e7b84eb8e25491443c5a310b08e1e2abc",
+    "DATA/N39_DIVERSE_KNOWN_TRAIN_TENSORS.pt": "189afbbebcc14f92a89430cd3ec225af538a33dd607aaaa3deef73aee83b7a86",
+    "DATA/N39_HELD_RECORDS.json": "d2b87e7a8609ffbb6c1a62cb6d42dc4cd8e3dfdeba273a57e711305d5e9712cf",
+    "DATA/N39_HELD_TENSORS.pt": "cd6643e949c1810258d3db498c668f391beb991f4c5be2a5884ed8cf90533567",
+    "DATA/N39_TWO_KNOWN_TRAIN_RECORDS.json": "6393fb792b4a080ecca8909138b3b472904781af51a123d5c2e5084f84f02673",
+    "DATA/N39_TWO_KNOWN_TRAIN_TENSORS.pt": "4f8b76b41dcc0797213c135ba2bf4b59399d39e8474caa998ceecd6036f08b67"
+  },
+  "shared_terminal_states": 5096,
+  "status": "PASS",
+  "unseen_law_formula_not_in_16_training_laws": true,
+  "unseen_law_training_examples": 0
+}

@@ -1,0 +1,3 @@
+Working directory: <temporary-tree>/research/E34
+Command: ['<python-env>/bin/python', 'verify_manifest.py']
+PASS 95 files verified; no data missing

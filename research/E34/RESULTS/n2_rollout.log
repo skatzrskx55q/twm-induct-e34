@@ -1,0 +1,23 @@
+DATA 2368 {'train': 1440, 'ID_state': 128, 'OOD_structure': 128, 'test_L2': 128, 'test_L3': 240, 'test_L4': 80, 'ambiguous': 64}
+PROGRESS 17 0 0.01
+PROGRESS 17 400 2.79
+PROGRESS 17 800 5.35
+PROGRESS 17 1200 8.19
+PROGRESS 17 1600 10.52
+PROGRESS 17 2000 12.85
+SEED 17 RESULTS [('test_L2', 1, 116, 116), ('test_L2', 4, 101, 101), ('test_L2', 8, 99, 93), ('test_L2', 16, 88, 85), ('test_L3', 1, 209, 209), ('test_L3', 4, 187, 180), ('test_L3', 8, 172, 168), ('test_L3', 16, 163, 158), ('test_L4', 1, 65, 65), ('test_L4', 4, 58, 55), ('test_L4', 8, 55, 52), ('test_L4', 16, 51, 48), ('OOD_structure', 1, 115, 115), ('OOD_structure', 4, 101, 99), ('OOD_structure', 8, 98, 96), ('OOD_structure', 16, 94, 89)]
+PROGRESS 29 0 15.34
+PROGRESS 29 400 18.03
+PROGRESS 29 800 20.63
+PROGRESS 29 1200 23.35
+PROGRESS 29 1600 25.66
+PROGRESS 29 2000 28.04
+SEED 29 RESULTS [('test_L2', 1, 117, 117), ('test_L2', 4, 101, 100), ('test_L2', 8, 96, 93), ('test_L2', 16, 92, 88), ('test_L3', 1, 212, 212), ('test_L3', 4, 190, 181), ('test_L3', 8, 177, 170), ('test_L3', 16, 162, 158), ('test_L4', 1, 64, 64), ('test_L4', 4, 56, 53), ('test_L4', 8, 53, 50), ('test_L4', 16, 49, 45), ('OOD_structure', 1, 116, 116), ('OOD_structure', 4, 103, 102), ('OOD_structure', 8, 100, 98), ('OOD_structure', 16, 95, 92)]
+PROGRESS 43 0 30.59
+PROGRESS 43 400 33.22
+PROGRESS 43 800 35.85
+PROGRESS 43 1200 39.35
+PROGRESS 43 1600 41.83
+PROGRESS 43 2000 44.1
+SEED 43 RESULTS [('test_L2', 1, 118, 118), ('test_L2', 4, 101, 101), ('test_L2', 8, 95, 92), ('test_L2', 16, 90, 85), ('test_L3', 1, 207, 207), ('test_L3', 4, 183, 179), ('test_L3', 8, 173, 168), ('test_L3', 16, 158, 154), ('test_L4', 1, 65, 65), ('test_L4', 4, 58, 55), ('test_L4', 8, 57, 53), ('test_L4', 16, 53, 49), ('OOD_structure', 1, 115, 115), ('OOD_structure', 4, 102, 101), ('OOD_structure', 8, 100, 97), ('OOD_structure', 16, 94, 91)]
+FINISHED 46.701772035999966

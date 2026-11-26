@@ -1,0 +1,26 @@
+{
+  "release": "0.1.0-research",
+  "id": "induct-e34",
+  "original_archive": "TWM_E34_COMPLETE_REPRODUCIBLE.zip",
+  "original_archive_sha256": "6d5b25d8a76a4d391c9fe5299954d1d0cf04a06d6a708182d93ea940224a4a44",
+  "native_directory": "research/E34",
+  "commands": {
+    "check": [
+      "verify_manifest.py"
+    ],
+    "demo": [
+      "CODE/e34_n2_rollout.py"
+    ]
+  },
+  "current_check": {
+    "name": "e34",
+    "exit_code": 0,
+    "seconds": 2.02,
+    "command": [
+      "python",
+      "verify_manifest.py"
+    ]
+  },
+  "historical_status": "Strong algorithmic research baseline (not neural)",
+  "source_licenses": []
+}
